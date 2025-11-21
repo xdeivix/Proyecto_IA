@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "app-parking-scanner",
+          "appId": "1:162731993901:android:dd39170f0e2d0c203541a4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "app-parking-scanner",
+          "configurations": {
+            "android": "1:162731993901:android:dd39170f0e2d0c203541a4",
+            "ios": "1:162731993901:ios:97828af3b8047ee03541a4",
+            "macos": "1:162731993901:ios:97828af3b8047ee03541a4",
+            "web": "1:162731993901:web:60026422d65a285b3541a4",
+            "windows": "1:162731993901:web:a1bf2a76484a3c2e3541a4"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "default",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
